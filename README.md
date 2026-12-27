@@ -6,7 +6,7 @@
 
 **A modern color toolkit for Chrome — pick, harmonize, and export colors with perceptual precision.**
 
-![Version](https://img.shields.io/badge/version-3.1.0-7c3aed) ![License](https://img.shields.io/badge/license-MIT-06b6d4) ![Chrome](https://img.shields.io/badge/Chrome-116%2B-4285F4) ![Manifest](https://img.shields.io/badge/Manifest-V3-34A853)
+![Version](https://img.shields.io/badge/version-3.1.0-7c3aed) ![License](https://img.shields.io/badge/license-MITNC--1.0-06b6d4) ![Chrome](https://img.shields.io/badge/Chrome-116%2B-4285F4) ![Manifest](https://img.shields.io/badge/Manifest-V3-34A853)
 
 </div>
 
@@ -138,7 +138,7 @@ Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ## 📄 License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MITNC-1.0 License](LICENSE).
 
 ---
 
